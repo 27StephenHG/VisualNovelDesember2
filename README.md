@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36637756/README.md)
 # Bini Hearts: You're My Only Heart (AI backend)
 
 The AI backend for **Bini Hearts**, a psychological visual novel where the player talks to a robot modelled on his late wife. It turns the main character into a Smart NPC: she replies in character, remembers the recent conversation, and reacts according to her emotional state.
